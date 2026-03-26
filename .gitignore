@@ -1,0 +1,16 @@
+# uv / Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+uv.lock
+
+# YOLO model weights (large binaries, auto-downloaded on first run)
+*.pt
+*.onnx
+*.engine
+
+# macOS
+.DS_Store
